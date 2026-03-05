@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+        
+        /* Side panel backgrounds - scroll with page */
+        .page-wrapper {
+            position: relative;
+            min-height: 100vh;
+        }
+
+        .side-panel {
+            position: absolute;
+            top: 0;
+            width: 15%;
+            height: 100%;
+            min-height: 100vh;
+            background-image: url('PXL_20250827_235447406.jpg');
+            background-size: cover;
+            /* position overridden per panel: left shows left of photo, right shows right */
+            background-attachment: scroll;
+            opacity: 0.2;
+            z-index: -1;
+        }
+
+        .side-panel-left {
+            left: 0;
+            background-position: left center;
+        }
+
+        .side-panel-right {
+            right: 0;
+            background-position: right center;
+        }
+
+        /* Center content area */
+        .main-content {
+            margin: 0 15%;
+            background: #faf8f5;
+            padding: 40px;
+            min-height: 2000px;
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="page-wrapper">
+        <!-- Side panels - scroll with page -->
+        <div class="side-panel side-panel-left"></div>
+        <div class="side-panel side-panel-right"></div>
+
+        <!-- Content -->
+        <div class="main-content">
+        <h1>Scroll down to test</h1>
+        <p>Your content goes here...</p>
+        <p style="margin-top: 1500px;">Bottom of page - keep scrolling!</p>
+        </div>
+    </div>
+</body>
+</html>
